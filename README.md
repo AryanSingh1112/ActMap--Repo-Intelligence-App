@@ -1,35 +1,23 @@
 # ActMap — AI-Powered Codebase Intelligence
 
+<img width="1896" height="912" alt="Screenshot 2026-11-29 003748" src="https://github.com/user-attachments/assets/9dbeda63-9ed0-404f-b063-78eb37caeb0f" />
+
+
 **Understand large codebases. Explore dependencies. Trace the impact of code changes.**
 
 ActMap is an AI-powered codebase intelligence platform that transforms GitHub repositories into interactive dependency maps. It helps developers understand unfamiliar projects, navigate complex codebases, discover how files depend on one another, and investigate the potential impact of code changes.
 
 Instead of manually navigating hundreds or thousands of files, developers can explore a repository through its structure, import relationships, framework-aware analysis, and an AI assistant that can investigate the actual source code.
 
----
 
-## Table of Contents
+Some Screenshots:
 
-- [The Problem](#the-problem)
-- [What ActMap Does](#what-actmap-does)
-- [How It Works](#how-it-works)
-- [Core Engineering](#core-engineering)
-  - [Repository Parsing](#1-repository-parsing)
-  - [Framework Detection](#2-framework-detection)
-  - [Dependency Graph](#3-dependency-graph)
-  - [Blast-Radius Analysis](#4-blast-radius-analysis)
-  - [AI Repository Assistant](#5-ai-repository-assistant)
-- [Architecture](#architecture)
-- [Security and Multi-Tenancy](#security-and-multi-tenancy)
-- [Performance and Optimization](#performance-and-optimization)
-- [Testing](#testing)
-- [Technology Stack](#technology-stack)
-- [Getting Started](#getting-started)
-- [Environment Variables](#environment-variables)
-- [Available Commands](#available-commands)
-- [Design Decisions](#design-decisions)
+<img width="1911" height="907" alt="Screenshot 2026-11-29 003908" src="https://github.com/user-attachments/assets/aa82196e-d42a-4452-a6ae-594ecec187b3" />
 
----
+<img width="1915" height="918" alt="Screenshot 2026-11-29 003944" src="https://github.com/user-attachments/assets/2c91e751-0c7e-4833-8322-0db3601d7792" />
+
+<img width="1907" height="907" alt="image" src="https://github.com/user-attachments/assets/ab52402b-ddab-4306-a367-237e2d6a96d1" />
+
 
 ## The Problem
 
